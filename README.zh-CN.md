@@ -254,6 +254,7 @@
 | [dsh-search](https://github.com/YUANMINGXUE/dsh-search) | 通过 CDP 驱动本机 Chromium 浏览器，为 DSH 增加 browser_search 与 browser_fetch 工具，无需搜索 API Key 或云端提供方。 | [![GitHub stars](https://img.shields.io/github/stars/YUANMINGXUE/dsh-search?style=flat&label=stars)](https://github.com/YUANMINGXUE/dsh-search/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-synomega](https://github.com/zbc0315/dsh-synomega) | 增加本地有机化学工具，覆盖逆合成、正向预测、路线规划、SynScore、分子演化与会话内结构可视化。 | [![GitHub stars](https://img.shields.io/github/stars/zbc0315/dsh-synomega?style=flat&label=stars)](https://github.com/zbc0315/dsh-synomega/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-paper-survey](https://github.com/zeros335882878/dsh-paper-survey) | 打包三项 DSH 技能，用于先解读后总结的论文阅读、经用户确认的文献调研，以及演示文稿生成或修订。 | [![GitHub stars](https://img.shields.io/github/stars/zeros335882878/dsh-paper-survey?style=flat&label=stars)](https://github.com/zeros335882878/dsh-paper-survey/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) | 通过基线快照识别并最小化或关闭任务期间新开的窗口，仅支持 Windows。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-window-sweeper?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-window-sweeper/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 
 ## 会话与存储
 
@@ -352,6 +353,7 @@
 | [dsh-memory](https://github.com/navid-kianfar/dsh-memory) | 以 DuckDB 为 DSH 增加项目级记忆，支持决策与上下文检索、规则持续注入、模型工具、可选语义召回及 Web 管理面板。 | [![GitHub stars](https://img.shields.io/github/stars/navid-kianfar/dsh-memory?style=flat&label=stars)](https://github.com/navid-kianfar/dsh-memory/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-selection-memory](https://github.com/niushuanan/dsh-selection-memory) | 提供需源码合入的 DSH 扩展，可引用、讨论或记住所选会话文本，并维护可分别编辑的用户与 AI 记忆库。 | [![GitHub stars](https://img.shields.io/github/stars/niushuanan/dsh-selection-memory?style=flat&label=stars)](https://github.com/niushuanan/dsh-selection-memory/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-context-compressor](https://github.com/qwert702/dsh-context-compressor) | 压缩当前对话，在同一工作区新建会话，并将摘要注入为起始上下文。 | [![GitHub stars](https://img.shields.io/github/stars/qwert702/dsh-context-compressor?style=flat&label=stars)](https://github.com/qwert702/dsh-context-compressor/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) | 检查 DSH 会话重放大小，并在备份后精简历史系统提示快照，缩小超限请求。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-session-doctor?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-session-doctor/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 
 ## 循环与调度
 
@@ -418,6 +420,9 @@
 | [dsh-teamwork](https://github.com/niushuanan/dsh-teamwork) | 提供需源码合入的 DSH 协作扩展，由一个协调 Agent 默认调用原生子 Agent，并按需接入外部编码专家。 | [![GitHub stars](https://img.shields.io/github/stars/niushuanan/dsh-teamwork?style=flat&label=stars)](https://github.com/niushuanan/dsh-teamwork/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [aifred-dsh-task-ledger](https://github.com/qiaoji1990-alt/aifred-dsh-task-ledger) | 增加与提供方无关的 DSH 任务生命周期工具，以幂等事件账本为后端，并可选接入 Aifred 桥。 | [![GitHub stars](https://img.shields.io/github/stars/qiaoji1990-alt/aifred-dsh-task-ledger?style=flat&label=stars)](https://github.com/qiaoji1990-alt/aifred-dsh-task-ledger/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-verify-reflux](https://github.com/zouyuanqing/dsh-verify-reflux) | 为带固定种子的 best-of-N 竞赛增加分层 Logprob、采样与模板评审器，并把分层上下文反馈回 DSH 工作流。 | [![GitHub stars](https://img.shields.io/github/stars/zouyuanqing/dsh-verify-reflux?style=flat&label=stars)](https://github.com/zouyuanqing/dsh-verify-reflux/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-broadcast](https://github.com/Yyhy110421/dsh-broadcast) | 把一条指令发给选中的多个 DSH 会话，支持附件与可选的结果汇总。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-broadcast?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-broadcast/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) | 持久等待文件出现、文件修改或进程退出，条件满足后自动唤醒原会话。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-durable-wait?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-durable-wait/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) | 在需要人工参与的步骤暂停任务，显示带有完成、跳过与取消操作的原生确认卡片。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-human-step?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-human-step/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 
 ## 运行时与沙箱
 
@@ -693,6 +698,8 @@
 | [dsh-multi-window](https://github.com/niushuanan/dsh-multi-window) | 提供需源码合入的 DSH Web 扩展，可并排运行多个会话，并隔离导航、草稿与运行时状态。 | [![GitHub stars](https://img.shields.io/github/stars/niushuanan/dsh-multi-window?style=flat&label=stars)](https://github.com/niushuanan/dsh-multi-window/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [deepseek-harness-vscode-desktop](https://github.com/Shonean/deepseek-harness-vscode-desktop) | 提供 DSH 的 VS Code 与桌面客户端，支持流式对话、行内 Diff、文件与选区上下文、审批、计划审阅及共享内核插件。 | [![GitHub stars](https://img.shields.io/github/stars/Shonean/deepseek-harness-vscode-desktop?style=flat&label=stars)](https://github.com/Shonean/deepseek-harness-vscode-desktop/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-ambient](https://github.com/weibaohui/dsh-ambient) | 在 DSH 中播放本地氛围音，提供悬浮播放器、目录场景、播放模式与定时关闭。 | [![GitHub stars](https://img.shields.io/github/stars/weibaohui/dsh-ambient?style=flat&label=stars)](https://github.com/weibaohui/dsh-ambient/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) | 让内置浏览器窗口不抢前台焦点、不遮挡其他窗口，同时保留浏览器操作能力，仅支持 Windows。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-quiet-browser?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-quiet-browser/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) | 一键收起或展开工作区上方的侧栏入口组，并在 localStorage 中保存状态。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-sidebar-fold?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-sidebar-fold/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 
 ## 集成
 
@@ -953,6 +960,8 @@
 | [dsh-health](https://github.com/Shizuku-keop/dsh-health) | 从日志或实时事件诊断 DSH 会话循环，以可审计证据评估振荡、停滞、参数漂移、工具失败、Token 与压缩健康。 | [![GitHub stars](https://img.shields.io/github/stars/Shizuku-keop/dsh-health?style=flat&label=stars)](https://github.com/Shizuku-keop/dsh-health/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [deepseek-harness-usage](https://github.com/syncended/deepseek-harness-usage) | 从本地会话记录生成 DSH 用量看板，展示 Token、模型估算成本、趋势与活动热力图，并支持价格覆盖。 | [![GitHub stars](https://img.shields.io/github/stars/syncended/deepseek-harness-usage?style=flat&label=stars)](https://github.com/syncended/deepseek-harness-usage/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-flow](https://github.com/weibaohui/dsh-flow) | 将 DSH 会话事件可视化为实时执行流程，展示工具调用、审批、重试与压缩事件。 | [![GitHub stars](https://img.shields.io/github/stars/weibaohui/dsh-flow?style=flat&label=stars)](https://github.com/weibaohui/dsh-flow/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) | 只读检查 AGENTS.md、SKILL.md 与插件提示文件中的规则冲突，并给出文件与行号建议。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-policy-linter?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-policy-linter/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) | 为白名单内的 Windows 系统设置创建快照并比较变化，支持恢复注册表、hosts 与用户环境变量。 | [![GitHub stars](https://img.shields.io/github/stars/Yyhy110421/dsh-system-snapshot?style=flat&label=stars)](https://github.com/Yyhy110421/dsh-system-snapshot/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 
 ## 贡献
 
