@@ -73,6 +73,7 @@
 | [dsh-LLM-quotes](https://github.com/v587d/dsh-LLM-quotes) | 在 DSH 模型设置中展示当前逐模型 API 价格与详细能力元数据，并支持自动路由匹配和手动回退。 | [![GitHub stars](https://img.shields.io/github/stars/v587d/dsh-LLM-quotes?style=flat&label=stars)](https://github.com/v587d/dsh-LLM-quotes/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-model-hub](https://github.com/yhyfhgs/dsh-model-hub) · <sub>已归档</sub> | 通过仅监听本机回环地址的 DSH 服务，统一提供方登录、模型元数据、默认选择、Composer 路由与 /model 命令。 | [![GitHub stars](https://img.shields.io/github/stars/yhyfhgs/dsh-model-hub?style=flat&label=stars)](https://github.com/yhyfhgs/dsh-model-hub/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-llm-codex](https://github.com/zzjxmy/dsh-llm-codex) | 为 DSH 模型接口增加 ChatGPT 订阅适配器，支持 PKCE 或设备 OAuth、令牌刷新与 Codex Responses 转发。 | [![GitHub stars](https://img.shields.io/github/stars/zzjxmy/dsh-llm-codex?style=flat&label=stars)](https://github.com/zzjxmy/dsh-llm-codex/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | BullModel OpenAI 兼容多模型提供商插件（`llm-pi-ai`、`BULLMODEL_API_KEY`），内置免 Key 实时比价、`$1` 预算估算与配置生成工具。 | [![GitHub stars](https://img.shields.io/github/stars/BullModel/dsh-plugin-bullmodel?style=flat&label=stars)](https://github.com/BullModel/dsh-plugin-bullmodel/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 
 ## 工具与技能
 
