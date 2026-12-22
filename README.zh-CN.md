@@ -698,6 +698,7 @@
 
 | Project | 一句话简介 | Stars | 引用网页 |
 | --- | --- | --- | --- |
+| [dsh-better-github](https://github.com/SamuelChung2010/dsh-better-github) | 复用本机 gh 登录，将 GitHub Issue 引入 DSH 会话草稿，评审 PR 差异并查看 CI 状态。 | [![GitHub stars](https://img.shields.io/github/stars/SamuelChung2010/dsh-better-github?style=flat&label=stars)](https://github.com/SamuelChung2010/dsh-better-github/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) | 为 DSH Web 加入面板和 Agent Bridge 工具，用于在哔哩哔哩等内容平台进行个性化发现。 | [![GitHub stars](https://img.shields.io/github/stars/whiteguo233/OpenBiliClaw?style=flat&label=stars)](https://github.com/whiteguo233/OpenBiliClaw/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-im](https://github.com/xmanrui/dsh-im) | 将 DSH 接入飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord、WhatsApp、iMessage 及可选的 AI Office 连接器。 | [![GitHub stars](https://img.shields.io/github/stars/xmanrui/dsh-im?style=flat&label=stars)](https://github.com/xmanrui/dsh-im/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 通过浏览器扩展将 DSH 智能体连接至 Chrome 或 Firefox，支持浏览器观察、导航、页面交互和截图。 | [![GitHub stars](https://img.shields.io/github/stars/omdsh-dev/dsh-browser?style=flat&label=stars)](https://github.com/omdsh-dev/dsh-browser/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
