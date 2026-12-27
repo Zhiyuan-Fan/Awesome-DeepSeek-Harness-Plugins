@@ -352,6 +352,7 @@
 | [dsh-memory](https://github.com/navid-kianfar/dsh-memory) | 以 DuckDB 为 DSH 增加项目级记忆，支持决策与上下文检索、规则持续注入、模型工具、可选语义召回及 Web 管理面板。 | [![GitHub stars](https://img.shields.io/github/stars/navid-kianfar/dsh-memory?style=flat&label=stars)](https://github.com/navid-kianfar/dsh-memory/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-selection-memory](https://github.com/niushuanan/dsh-selection-memory) | 提供需源码合入的 DSH 扩展，可引用、讨论或记住所选会话文本，并维护可分别编辑的用户与 AI 记忆库。 | [![GitHub stars](https://img.shields.io/github/stars/niushuanan/dsh-selection-memory?style=flat&label=stars)](https://github.com/niushuanan/dsh-selection-memory/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 | [dsh-context-compressor](https://github.com/qwert702/dsh-context-compressor) | 压缩当前对话，在同一工作区新建会话，并将摘要注入为起始上下文。 | [![GitHub stars](https://img.shields.io/github/stars/qwert702/dsh-context-compressor?style=flat&label=stars)](https://github.com/qwert702/dsh-context-compressor/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
+| [dsh-undohaven](https://github.com/Antipas/undohaven) | 非官方第三方备份插件与 CLI：为 dsh 家目录创建 AES-256-GCM 加密快照，在版本升级前保留回滚点并支持救援与换机迁移（恢复需在 dsh 退出后执行）。 | [![GitHub stars](https://img.shields.io/github/stars/Antipas/undohaven?style=flat&label=stars)](https://github.com/Antipas/undohaven/stargazers) | <details><summary>0 个网页</summary><sub>暂无已验证的引用网页。</sub></details> |
 
 ## 循环与调度
 
